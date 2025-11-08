@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>K SPOORTHI — Developer</title>
+  <meta name="description" content="Portfolio of K SPOORTHI — Web Developer" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="avatar" id="avatar"><strong>KS</strong></div>
+        <div class="name">K SPOORTHI</div>
+        <div class="role">Developer</div>
+      </div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="socials">
+        <a href="mailto:spoorthireddy2020@gmail.com" title="Email">✉️</a>
+        <a href="https://github.com/Spoorthire" target="_blank" title="GitHub">🐱</a>
+        <a href="https://www.linkedin.com/in/spoorthi-reddy-a7a0b82bb" target="_blank" title="LinkedIn">🔗</a>
+      </div>
+      <div class="sidebar-footer">© <span id="year"></span> K SPOORTHI</div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <button id="menuToggle" aria-label="Toggle menu">☰</button>
+        <div class="top-actions">
+          <button id="themeToggle" aria-label="Toggle theme">🌗</button>
+          <a class="btn" href="#contact">Hire Me</a>
+        </div>
+      </header>
+
+      <section id="home" class="section hero">
+        <div class="hero-left">
+          <h1 class="typing">Hi, I'm <span class="accent">K SPOORTHI</span></h1>
+          <p class="subtitle">Developer building engaging and scalable applications.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn" href="SpoorthiReddy_Resume.pdf" download>Download Resume</a>
+          </div>
+          <ul class="contact-mini">
+            <li><strong>Location:</strong> Elkacharla, Bhoothpur, Mahbubnagar, Telangana</li>
+            <li><strong>Phone:</strong> +91 630-954-5327</li>
+            <li><strong>Email:</strong> spoorthireddy2020@gmail.com</li>
+          </ul>
+        </div>
+        <div class="hero-right">
+          <div class="profile-card">
+            <img id="profileImg" src="sp_img.jpeg" alt="K Spoorthi" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 200 200\'><rect width=\'100%\' height=\'100%\' fill=\'%236ec1ff\'/><text x=\'50%\' y=\'55%\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-size=28 font-family=\'Poppins,sans-serif\' fill=\'%23fff\'>NR</text></svg>'" />
+            <div class="badge">Developer</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <h2>About Me</h2>
+        <div class="card about-card">
+          <p>Passionate Developer with a commitment to continuous learning and professional growth. Skilled in team collaboration and applying innovative approaches to overcome challenges. Adept at translating ideas into efficient,scalable, and user-focused solutions.</p>
+          <div class="facts">
+            <div><strong>Education:</strong> B.Tech CSE (AIML), Sri Indu College of Engineering and Technology (2022-2026) — CGPA: 8.0</div>
+            <div><strong>Languages:</strong> Telugu, English</div>
+            <div><strong>Hobbies:</strong> Listening to Podcasts</div>
+            <div><strong>DOB:</strong> 09-Feb-2005</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="grid projects-grid">
+          <article class="project-card">
+            <h3>UPI Fraud Transaction Detection using Machine Learning</h3>
+            <p> Designed and implemented a Machine Learning-based system for UPI fraud detection to enhance payment security and reduce fraudulent activities (efficiency: 90%).</p>
+            <div class="meta">Tech Stack: Python, Machine Learning</div>
+            
+          </article>
+
+
+
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill"><strong>Python</strong><div class="bar"><span style="width:76%"></span></div></div>
+          <div class="skill"><strong>DSA</strong><div class="bar"><span style="width:72%"></span></div></div>
+          <div class="skill"><strong>Java</strong><div class="bar"><span style="width:68%"></span></div></div>
+          <div class="skill"><strong>AI</strong><div class="bar"><span style="width:76%"></span></div></div>
+          <div class="skill"><strong>ML</strong><div class="bar"><span style="width:82%"></span></div></div>
+        </div>
+      </section>
+
+      <section id="certifications" class="section">
+        <h2>Certifications</h2>
+        <div class="card certifications-card">
+          <ul class="certifications-list">
+            <li>Programming Fundamentals using Python – Infosys</li>
+            <li>Web Development Internship – Plasmid</li>
+            <li>Introduction to Artificial Intelligence – Great Learning</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="resume" class="section">
+        <h2>Resume</h2>
+        <div class="card">
+          <a class="btn primary" href="SpoorthiReddy_Resume.pdf" download>Download Resume (PDF)</a>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contact</h2>
+        <div class="card contact-card">
+          <form id="contactForm" onsubmit="return false;">
+            <div class="form-row">
+              <label for="cname">Name</label>
+              <input id="cname" required placeholder="Your name" />
+            </div>
+            <div class="form-row">
+              <label for="cemail">Email</label>
+              <input id="cemail" type="email" required placeholder="you@example.com" />
+            </div>
+            <div class="form-row">
+              <label for="cmessage">Message</label>
+              <textarea id="cmessage" rows="5" required placeholder="Tell me about your project..."></textarea>
+            </div>
+            <div class="form-row">
+              <button id="sendBtn" class="btn primary">Send Message</button>
+              <span id="formMsg" class="form-msg"></span>
+            </div>
+          </form>
+
+          <div class="contact-info">
+            <h4>Contact Details</h4>
+            <p>Elkacharla (V), Bhoothpur (M), Mahbubnagar (D), Telangana – 509406</p>
+            <p>Phone: +91 630-954-5327</p>
+            <p>Email: <a href="mailto:spoorthireddy2020@gmail.com">spoorthireddy2020@gmail.com</a></p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <div class="container">Languages: Telugu | English </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
